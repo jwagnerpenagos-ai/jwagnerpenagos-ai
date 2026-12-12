@@ -1,118 +1,40 @@
-# Hola, soy José Felipe Wagner Penagos 👋
+# José Felipe Wagner Penagos
 
-¡Bienvenido a mi GitHub!
-Soy estudiante de Ingeniería de Sistemas apasionado por el desarrollo de software, la tecnología y la construcción de soluciones que mezclen funcionalidad, organización y buena experiencia de usuario.
+Estudiante de **Ingeniería de Sistemas** (7.º semestre) en la Universidad Santo Tomás, Tunja · Duitama, Boyacá, Colombia.
 
-Me interesa el desarrollo tanto frontend como backend, la arquitectura de software, la gestión de proyectos tecnológicos y el aprendizaje constante de nuevas herramientas y metodologías.
+Me gusta construir cosas que funcionen de punta a punta: desde el modelo o la API hasta la interfaz que alguien usa. Últimamente trabajo sobre todo en **IA generativa, RAG, automatización** y **aplicaciones web full stack**.
 
----
-
-## Acerca de mí
-
-* 🎓 **Carrera**: Ingeniería de Sistemas
-* 📍 **Ubicación**: Duitama, Boyacá - Colombia
-* 💻 **Intereses principales**: Desarrollo de software, arquitectura de sistemas, gestión de proyectos y tecnología
-* 🚀 **Actualmente trabajando en**: Aplicaciones web, APIs, proyectos académicos y proyectos full stack
-* 🌱 **Aprendiendo actualmente**: React, Flask, gestión y gerencia de proyectos TI, machine learning y buenas prácticas de desarrollo
-* 💬 **Pregúntame sobre**: Desarrollo web, GitHub, React, Python, APIs, bases de datos y proyectos universitarios
+📫 [jwagnerpenagos@gmail.com](mailto:jwagnerpenagos@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-felipe-wagner-penagos-20406b401/)
 
 ---
 
-## Habilidades y Tecnologías
+## Proyectos destacados
 
-### 🚀 Desarrollo Web
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| 🦇 [**BatGAN Lab**](https://github.com/jwagnerpenagos-ai/batgan-lab) · [demo](https://jwagnerpenagos-ai.github.io/batgan-lab/) | DCGAN que aprende a dibujar murciélagos con el dataset Quick, Draw!, más un laboratorio web para entrenarla en vivo en el navegador. | PyTorch, TensorFlow.js, JavaScript |
+| 🤖 [**Latinoamérica Comparte · Chatbot RAG**](https://github.com/jwagnerpenagos-ai/latinoamerica-comparte-rag-chatbot) | Chatbot que responde con base en los documentos reales de la organización, con recuperación híbrida y respuesta controlada cuando no hay contexto. | FastAPI, FAISS, Sentence Transformers, Groq, React |
+| 🏥 [**Proyecto TIC Hospitalario**](https://github.com/jwagnerpenagos-ai/proyecto-ticHospitalario) | Plataforma para gestionar y monitorear la infraestructura tecnológica de un hospital: dispositivos, métricas, alertas y roles. | React, Flask (microservicios), API Gateway, PostgreSQL, Docker |
+| 🎙️ [**Orianna**](https://github.com/jwagnerpenagos-ai/Orianna) | Asistente personal por notas de voz en Telegram que organiza calendario, Drive y Gmail. *(En desarrollo)* | n8n, Docker, Telegram Bot API, Google APIs |
+| 🎨 [**Generador de imágenes SD-Turbo**](https://github.com/jwagnerpenagos-ai/sd-turbo) | Text-to-image en CPU con Stable Diffusion Turbo, con ejemplos de prompts y parámetros. | Python, Hugging Face diffusers |
+| 🌱 [**Neurona para riego de plantas**](https://github.com/jwagnerpenagos-ai/neurona-riego-plantas) | Neurona artificial desde cero (sigmoide + descenso del gradiente) que decide si regar según humedad y temperatura. | Python |
 
-* HTML
-* CSS
-* JavaScript
-* React
-* Vite
-
-### ⚙️ Backend y Programación
-
-* Python
-* Flask
-* APIs REST
-* JWT Authentication
-* Arquitectura cliente-servidor
-* Desarrollo orientado a servicios
-
-### 🗄️ Bases de Datos
-
-* MySQL
-* PostgreSQL
-
-### 🤖 Ciencia de Datos e IA
-
-* Machine Learning básico
-* NLP
-* SVM
-* Árboles de Decisión
-* Random Forest
-
-### 📊 Gestión y Gerencia
-
-* Gestión de proyectos TI
-* Modelado y organización de sistemas
-* Trabajo colaborativo con Git y GitHub
-* Documentación técnica
-
-### 🔧 Herramientas
-
-* Git
-* GitHub
-* Postman
-* VS Code
-* Docker (básico)
+Otros experimentos de IA generativa: [SDXL](https://github.com/jwagnerpenagos-ai/sd-xl) · [Chatterbox TTS](https://github.com/jwagnerpenagos-ai/chatterbox-tts) · [MusicGen](https://github.com/jwagnerpenagos-ai/musicgen)
 
 ---
 
-## Proyectos Destacados
+## Tecnologías
 
-### 📌 En construcción...
-
-Actualmente estoy organizando y documentando mis proyectos para publicarlos de manera más profesional.
-
-Algunos de los proyectos incluyen:
-
-* Aplicaciones Full Stack con React y Flask
-* Sistemas con autenticación y manejo de usuarios
-* APIs y arquitectura de servicios
-* Proyectos académicos enfocados en software e IA
-* Interfaces modernas y responsivas
-* Integración de bases de datos y backend
+**Lenguajes:** Python · JavaScript · SQL · HTML/CSS
+**Backend:** FastAPI · Flask · APIs REST · JWT · microservicios
+**Frontend:** React · Vite
+**IA / ML:** PyTorch · TensorFlow.js · Hugging Face · RAG (FAISS, embeddings) · scikit-learn
+**Datos:** PostgreSQL · MySQL · Supabase
+**Infra y automatización:** Docker · n8n · Vercel · Oracle Cloud · Git/GitHub
 
 ---
 
-## Objetivos
+## Ahora mismo
 
-Mi objetivo es seguir creciendo como desarrollador y futuro ingeniero, fortaleciendo tanto la parte técnica como la gestión de proyectos tecnológicos.
-
-Busco crear soluciones útiles, escalables y bien estructuradas, mientras continúo aprendiendo nuevas tecnologías y metodologías.
-
----
-
-## Contacto
-
-¡Siempre abierto a colaborar, aprender y participar en proyectos interesantes! 🚀
-
-* 🌐 **GitHub**: [jwagnerpenagos-ai](https://github.com/jwagnerpenagos-ai)
-* 💼 **LinkedIn**: https://www.linkedin.com/in/jos%C3%A9-felipe-wagner-penagos-20406b401/
-* 🌎 **Portfolio**: En construcción...
-
----
-
-## Actividad en GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jwagnerpenagos-ai\&show_icons=true\&hide_border=true\&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jwagnerpenagos-ai\&hide_border=true\&layout=compact)
-
----
-
-## Un poco más
-
-Disfruto aprender construyendo proyectos, experimentar con nuevas tecnologías y mejorar constantemente la calidad de lo que desarrollo.
-
-Gracias por visitar mi perfil 👨‍💻
-¡Siéntete libre de explorar mis repositorios y conectar conmigo!
+- 🔍 Buscando **prácticas empresariales** en un rol de tecnología.
+- 📚 Profundizando en IA generativa, calidad y seguridad de software, y cloud computing.
