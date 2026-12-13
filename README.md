@@ -4,7 +4,7 @@ Estudiante de **Ingeniería de Sistemas** (7.º semestre) en la Universidad Sant
 
 Me gusta construir cosas que funcionen de punta a punta: desde el modelo o la API hasta la interfaz que alguien usa. Últimamente trabajo sobre todo en **IA generativa, RAG, automatización** y **aplicaciones web full stack**.
 
-📫 [jwagnerpenagos@gmail.com](mailto:jwagnerpenagos@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-felipe-wagner-penagos-20406b401/)
+🌐 **[Mi portafolio](https://jose-felipe-wagner.vercel.app)** · 📫 [jwagnerpenagos@gmail.com](mailto:jwagnerpenagos@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-felipe-wagner-penagos-20406b401/)
 
 ---
 
